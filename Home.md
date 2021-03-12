@@ -2,7 +2,7 @@ The Dot Factory is posted by [eran.io](http://www.eran.io/the-dot-factory-an-lcd
 
 The dot-matrix display module is also referred to as the "graphics display". Many microcontroller (MCU) projects would need a means more than a few LEDs to interact with their user. In such projects, the graphics display provides a man-machine interfacce that is both information-rich and easy-to-read. Their low cost and lower power consumption easily justify the improved sophistication in the end product. 
 
-To drive a graphics display, arrays of byte are used to store graphic symbols such as character and icon. The individual bits in a byte that represents a pixel state (on/off, light/dark). For example, capital letter 'A' in an 8-column 5-row pattern: 
+To drive a graphics display, arrays of byte are used to store graphic symbols such as character and icon. The individual bits in a byte represents a pixel state (on/off, light/dark). For example, capital letter 'A' in an 8-column 5-row pattern: 
 
 `00011000  0x18`\
 `00100100  0x24`\
