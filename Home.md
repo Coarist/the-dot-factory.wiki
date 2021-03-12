@@ -14,5 +14,7 @@ The developer could create these byte arrays by hand. It can become intensive wo
 
 The Dot Factory comes a handy tool for such scenario. When running the DTF Windows program, the developer select font, character size(s) and the subset(s) of character. TDF draws in the specified Windows font, then auto-magically generates the "C" structures and constant arrays as the developer wishes. The generated "C" code can be plugged into the programmer's code project. The programmer writes appropriate code to draw in the bit-pattern for each character that he/she desires, and output to the graphics display. The selected Windows typefaces are displayed on the target device. 
 
+Likewise, The Dot Factory can also convert bitmap picture in a similar fashion which is very useful for icons or even pictures. TDF translates them into 'C' byte arrays that the developer can implemented onto the target device. 
+
     
 
