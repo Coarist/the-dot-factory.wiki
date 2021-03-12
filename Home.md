@@ -12,7 +12,7 @@ To drive a graphics display, arrays of byte are used to store graphic symbols su
 
 The developer could create these byte arrays by hand. It can become intensive work when the byte array gets large. For example, when Asian character sets are to be implemented or when many different character sizes are desired. 
 
-The Dot Factory comes a handy tool for such scenario. When running the DTF Windows program, the developer select font, character size(s) and the subset of characters. TDF draws in the specified Windows font, then auto-magically generates the "C" structures and constant arrays as the developer wishes. The generated "C" code can be plugged into the programmer's code project. The programmer writes appropriate code to draw in the bit-pattern for each character that he/she desires, and output to the graphics display. The selected Windows typefaces are displayed on the target device. 
+The Dot Factory comes a handy tool for such scenario. When running the DTF Windows program, the developer select font, character size(s) and the subset(s) of character. TDF draws in the specified Windows font, then auto-magically generates the "C" structures and constant arrays as the developer wishes. The generated "C" code can be plugged into the programmer's code project. The programmer writes appropriate code to draw in the bit-pattern for each character that he/she desires, and output to the graphics display. The selected Windows typefaces are displayed on the target device. 
 
     
 
