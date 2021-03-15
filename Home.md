@@ -22,7 +22,7 @@ To drive a graphics display, arrays of byte are used to store graphic symbols su
 `10000001  0x81`\
 `10000001  0x81`
 
-WHile the developer could create these byte arrays by hand, workload can become intensive when the byte array becomes large - for example, when Asian character sets are to be implemented or when many different character sizes are desired. 
+While the developer could create these byte arrays by hand, workload can become intensive when the byte array becomes large - for example, when Asian character sets are to be implemented or when many different character sizes are desired. 
 
 The Dot Factory comes a handy tool for such scenario. When running the **TDF** Windows program, the developer select font, character size(s) and the subset(s) of character. **TDF** draws in the specified Windows font, then auto-magically generates the "C" structures and constant arrays in accordance with the developer's choice. The generated "C" code can be plugged into the programmer's code project. The programmer writes appropriate code to load bit-pattern for each character that he/she desires, and output to the graphics display. The selected Windows typefaces are displayed on the target device. 
 
