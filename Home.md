@@ -26,6 +26,8 @@ While the developer could create these byte arrays by hand, workload can become 
 
 The Dot Factory comes a handy tool for such scenario. When running the **TDF** Windows program, the developer select font, character size(s) and the subset(s) of character. **TDF** draws in the specified Windows font, then auto-magically generates the "C" structures and constant arrays in accordance with the developer's choice. The generated "C" code can be plugged into the programmer's code project. The programmer writes appropriate code to load bit-pattern for each character that he/she desires, and output to the graphics display. The selected Windows typefaces are displayed on the target device. 
 
+Font data on large operation system (OS) such as Windows are scalable fonts that spans mega-bytes of data. Using **TDF** the resulting font data would typically requires only a few kilo-bytes of Flash-ROM on the target MCU system. 
+
 Likewise, The Dot Factory can also convert bitmap picture in a fashion similar to fonts (discussed above) which is very useful for icons or even pictures. TDF translates them into "C" byte arrays that the developer can implemented onto the target device. 
 
 The structs and arrays mentioned above have been, so far, referred to narrowly as code entities in the "C" programming language. It would be useful to point out that the output of **TDF** is more generally suitable for both "C" and "C++". 
