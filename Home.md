@@ -1,6 +1,6 @@
 The Dot Factory **TDF** is posted by [eran.io](http://www.eran.io/the-dot-factory-an-lcd-font-and-image-generator/). 
 
-**TDF** can be viewed as a font translator. https://github.com/Coarist/the-dot-factory/wiki/_new
+**TDF** can be viewed as a font translator. 
 
 Microcontroller (MCU) developers who uses graphics display (e.g. dot-matrix LCD) can use **TDF** to translate any Windows fonts into "C" data. The developer would run the **TDF** progarm on a Windows computer. On the user interface (UI) he/she would select a font, the font size and the character set. When this selection is complete click the "Generate" button. **TDF** translates the selection into "C" source code which can be included into the developer's source code project. The developer would then compiled his/her code project for the MCU to execute. 
 
