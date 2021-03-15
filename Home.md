@@ -2,7 +2,7 @@
   <img src="https://github.com/Coarist/the-dot-factory/blob/master/TheDotFactory/Logo1Small.png?raw=true" width="120" title="Visual Studio project properties">
 </p>
 
-The Dot Factory **TDF** is posted by [pavius](https://github.com/pavius/the-dot-factory). A user guide is presented by [eran.io](http://www.eran.io/the-dot-factory-an-lcd-font-and-image-generator/). 
+The Dot Factory **TDF** is posted by [pavius](https://github.com/pavius/the-dot-factory). It is a software tool which generates fonts for dot matrix displays. Eran Duchan provided [A tech journal](http://www.eran.io/the-dot-factory-an-lcd-font-and-image-generator/). On 15 March 2021 [binary v.1.1](https://github.com/Coarist/the-dot-factory/releases/tag/v.1.1) is released. 
 
 <h3>TDF: a font translator</h3>
 
