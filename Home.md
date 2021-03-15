@@ -8,7 +8,7 @@ Fonts are large files. By selecting font, size and character subset, font(s) gen
 
 Using **TDF** the developer can easily embed alphanumeric fonts of many sizes into his/her target MCU. Additionally, developers who wish to use International character sets can do so without requiring extra effort. ***TDF*** will be a ultra-useful utility program for MCU developers who needs non-English languages such as Asian fonts. 
 
-***TDF*** is distributed under the MIT license. This license text file is included in the source code and it must be included in any distribution. The installer will display this license and the user must accept it in order that the installation can proceed. 
+**TDF** is distributed under the MIT license. This license text file is included in the source code and it must be included in any distribution. The installer will display this license and the user must accept it in order that the installation can proceed. 
 
 <h3>Further information</h3>
 
@@ -28,6 +28,6 @@ The Dot Factory comes a handy tool for such scenario. When running the DTF Windo
 
 Likewise, The Dot Factory can also convert bitmap picture in a fashion similar to fonts (discussed above) which is very useful for icons or even pictures. TDF translates them into "C" byte arrays that the developer can implemented onto the target device. 
 
-The structs and arrays mentioned above have been, so far, referred to narrowly as code entities in the "C" programming language. It would be useful to point out that the output of TDF is more generally suitable for both "C" and "C++". 
+The structs and arrays mentioned above have been, so far, referred to narrowly as code entities in the "C" programming language. It would be useful to point out that the output of **TDF** is more generally suitable for both "C" and "C++". 
     
 
