@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="https://github.com/Coarist/the-dot-factory/blob/master/TheDotFactory/Logo1Small.png?raw=true" width="120" title="Visual Studio project properties">
+</p>
+
 The Dot Factory **TDF** is posted by [eran.io](http://www.eran.io/the-dot-factory-an-lcd-font-and-image-generator/). 
 
 <h3>TDF: a font translator</h3>
